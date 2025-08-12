@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/purple3"
+    android:padding="20dp"
+    android:scrollbars="none"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BOOK AN"
+            android:textColor="@color/purple2"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Appointment"
+            android:textColor="@color/purple2"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Section: Personal Info -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PERSONAL INFORMATION :"
+            android:textColor="@color/purple2"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/purple2"
+            android:layout_marginBottom="10dp"
+            />
+
+        <EditText
+            android:id="@+id/txtfirstname"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:hint="First Name"
+            android:textColor="@android:color/black"
+            android:textSize="17sp"
+        />
+        <EditText
+            android:id="@+id/txtlastname"
+            android:hint="Last Name"
+            android:layout_width="280dp"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            />
+
+        <EditText
+            android:id="@+id/txtemail"
+            android:hint="Email"
+            android:textColor="@color/black"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:inputType="textEmailAddress"
+            android:textSize="17sp"
+
+            />
+
+        <EditText
+            android:id="@+id/txtcontact"
+            android:hint="Contact Number"
+            android:textColor="@color/black"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:inputType="phone"
+            android:textSize="17sp"
+
+            />
+
+        <!-- Section: Services -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SERVICES :"
+            android:textColor="@color/purple2"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"
+            />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/purple2"
+            android:layout_marginBottom="16dp"
+            />
+        <CheckBox
+            android:id="@+id/checkbox1"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Cleansing - Rs.200"
+            android:textColor="@color/purple2"
+            android:padding="0dp"
+            app:buttonTint="@color/purple2"/>
+
+        <CheckBox
+            android:id="@+id/checkbox2"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Double Cleansing - Rs.230"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2"/>
+
+        <CheckBox
+            android:id="@+id/checkbox3"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Basic Facial - Rs.800"
+            android:textColor="@color/purple2"
+            android:padding="0dp"
+            app:buttonTint="@color/purple2"/>
+
+        <CheckBox
+            android:id="@+id/checkbox4"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Supreme Facial - Rs.1000"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2"/>
+
+        <CheckBox
+            android:id="@+id/checkbox5"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Bridal Facial - Rs.1500"
+            android:textColor="@color/purple2"
+            android:padding="0dp"
+            app:buttonTint="@color/purple2"/>
+        <CheckBox
+            android:id="@+id/checkbox6"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Manicure - Rs.200"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2"/>
+
+        <CheckBox
+            android:id="@+id/checkbox7"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Pedicure - Rs.250"
+            android:textColor="@color/purple2"
+            android:padding="0dp"
+            app:buttonTint="@color/purple2"/>
+
+
+        <CheckBox
+            android:id="@+id/checkbox8"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Hairwash - Rs.230"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2"/>
+        <CheckBox
+            android:id="@+id/checkbox9"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Haircut - Rs.200"
+            android:textColor="@color/purple2"
+            android:padding="0dp"
+            app:buttonTint="@color/purple2"
+            />
+
+        <CheckBox
+            android:id="@+id/checkbox10"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Hair Style - Rs.230"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2" />
+
+        <CheckBox
+            android:id="@+id/checkbox11"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Party Makeup - Rs.2000"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2"
+            />
+        <CheckBox
+            android:id="@+id/checkbox12"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Bridal Makeup - Rs.3000"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2"
+            />
+        <CheckBox
+            android:id="@+id/checkbox13"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Package 1: Bridal Facial + Bridal Makeup - Rs.4000"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2"
+            />
+        <CheckBox
+            android:id="@+id/checkbox14"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Package 2: Cleansing + Manicure + Padicure - Rs.650"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2"
+            />
+        <CheckBox
+            android:id="@+id/checkbox15"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:text="Package 3: Hairwash + Haircut - Rs.350"
+            android:textColor="@color/purple2"
+            app:buttonTint="@color/purple2"
+            />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DATE and TIME :"
+        android:textColor="@color/purple2"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/purple2"
+        android:layout_marginBottom="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Date :"
+            android:textColor="@color/purple2"
+            android:textSize="18sp"
+            android:layout_marginEnd="8dp"/>
+
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="mm/dd/yyyy"
+            android:textColor="@color/black"
+            android:padding="8dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:drawableEnd="@drawable/calender2"
+            android:drawableTint="@color/purple2"            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Time :"
+            android:textColor="@color/purple2"
+            android:textSize="18sp"
+            android:layout_marginEnd="8dp"/>
+
+        <EditText
+            android:id="@+id/etTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="--:--"
+            android:textColor="@color/black"
+            android:padding="8dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:drawableEnd="@drawable/time"
+            android:drawableTint="@color/purple2"
+            />
+    </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingTop="20dp"
+            android:weightSum="2">
+            <!--    <LinearLayout-->
+            <!--        android:layout_width="0dp"-->
+            <!--        android:layout_weight="1"-->
+            <!--        android:layout_height="wrap_content"-->
+            <!--        android:padding="0dp"-->
+            <!--        android:layout_marginTop="20dp"-->
+            <!--        android:layout_marginBottom="20dp"-->
+            <!--        android:background="@drawable/top_rounded_background">-->
+            <androidx.cardview.widget.CardView
+                xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginEnd="16dp"
+                android:backgroundTint="@color/purple2"
+                card_view:cardCornerRadius="6dp"
+                card_view:cardElevation="6dp">
+
+                <Button
+                    android:id="@+id/btnSubmit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:paddingLeft="32dp"
+                    android:paddingTop="12dp"
+                    android:paddingRight="32dp"
+                    android:paddingBottom="12dp"
+                    android:text="SUBMIT"
+                    android:textColor="@color/purple3"
+                    android:textSize="16dp"
+                    android:textStyle="bold"
+                    app:backgroundTint="@color/purple2"
+                    android:background="@drawable/btn_roundedsquare"
+                    />
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView
+                xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:backgroundTint="@color/purple2"
+                card_view:cardCornerRadius="6dp"
+                card_view:cardElevation="6dp">
+
+                <Button
+                    android:id="@+id/btnReset"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:paddingLeft="32dp"
+                    android:paddingTop="12dp"
+                    android:paddingRight="32dp"
+                    android:paddingBottom="12dp"
+                    android:text="RESET"
+                    android:textColor="@color/purple3"
+                    android:textSize="16dp"
+                    android:textStyle="bold"
+                    android:background="@drawable/btn_roundedsquare"
+                    app:backgroundTint="@color/purple2"
+                    />
+            </androidx.cardview.widget.CardView>
+            <!--    </LinearLayout>-->
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

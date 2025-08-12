@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.GlamX_Salon_Project" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">@color/purple2</item>
+    </style>
+
+    <style name="Theme.GlamX_Salon_Project" parent="Base.Theme.GlamX_Salon_Project" />
+
+    <style name="Theme.GlamX_Salon_Project.CustomActivityTheme1" parent="Base.Theme.GlamX_Salon_Project">
+        <!-- Override the primary color just for this activity -->
+        <item name="colorPrimary">@color/purple3</item> <!-- Use your desired color -->
+    </style>
+    <style name="Theme.GlamX_Salon_Project.CustomActivityTheme2" parent="Base.Theme.GlamX_Salon_Project">
+        <!-- Override the primary color just for this activity -->
+        <item name="colorPrimary">@color/darkpurple</item> <!-- Use your desired color -->
+    </style>
+
+</resources>
+

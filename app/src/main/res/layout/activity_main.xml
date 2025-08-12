@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="15dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp"
+        android:layout_marginTop="40dp"
+        android:gravity="center_vertical"
+        android:background="@color/purple3">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="30dp"
+            android:scaleType="centerCrop"
+            android:background="@android:color/transparent"
+            android:src="@drawable/logo1"
+            app:tint="@color/purple" />
+
+        <ImageView
+            android:layout_width="55dp"
+            android:layout_height="15dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginTop="6dp"
+            android:background="@android:color/transparent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/logoname"
+            app:tint="@color/purple" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:id="@+id/topbtn1"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/notification"
+                android:background="@android:color/transparent"
+                android:scaleType="centerCrop"
+                android:layout_marginEnd="15dp"
+                app:tint="@color/purple2"
+                android:focusable="true"
+                android:clickable="true"/>
+
+            <View
+                android:id="@+id/redDot"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="20dp"
+                android:background="@drawable/rounded_button_background"
+                android:backgroundTint="#ff0000"
+                android:visibility="gone"
+                />
+        </FrameLayout>
+
+
+        <ImageButton
+            android:id="@+id/topbtn2"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/profile2"
+            android:background="@android:color/transparent"
+            android:scaleType="centerCrop"
+            android:layout_marginEnd="15dp"
+            app:tint="@color/purple2"
+            android:focusable="true"
+            android:clickable="true"/>
+    </LinearLayout>
+
+    <!-- Fragment container -->
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/purple2"
+        app:itemIconTint="@drawable/nav_item_color"
+        app:itemTextColor="@color/purple3"
+        app:menu="@menu/bottom_nav_menu"
+        />
+
+</LinearLayout>

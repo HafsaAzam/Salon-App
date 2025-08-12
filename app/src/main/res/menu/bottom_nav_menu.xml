@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/purple2">
+
+    <item
+        android:id="@+id/bottombtn1"
+        android:icon="@drawable/home"
+        android:title="Home"
+        app:tint="@color/purple3"
+        android:textColor="@color/purple3"/>
+
+    <item
+        android:id="@+id/bottombtn2"
+        android:icon="@drawable/appointment"
+        android:title="Appointment"
+        app:tint="@color/purple3"
+        android:textColor="@color/purple3"/>
+
+    <item
+        android:id="@+id/bottombtn3"
+        android:icon="@drawable/reviews"
+        android:title="Reviews"
+        app:tint="@color/purple3"
+        android:textColor="@color/purple3"/>
+
+    <item
+        android:id="@+id/bottombtn4"
+        android:icon="@drawable/gall1"
+        android:title="Gallery"
+        app:tint="@color/purple3"
+        android:textColor="@color/purple3"/>
+    <item
+        android:id="@+id/bottombtn5"
+        android:icon="@drawable/contact"
+        android:title="Contact"
+        app:tint="@color/purple3"
+        android:textColor="@color/purple3"/>
+
+</menu>
+
+<!--<LinearLayout-->
+<!--android:id="@+id/bottomNavigation"-->
+<!--android:layout_width="match_parent"-->
+<!--android:layout_height="wrap_content"-->
+<!--android:orientation="horizontal"-->
+<!--android:background="@color/purple1"-->
+<!--android:paddingTop="5dp"-->
+<!--android:paddingBottom="5dp"-->
+<!--android:weightSum="5"-->
+<!--android:clickable="true"-->
+<!--android:focusable="true"-->
+<!--    >-->
+<!--<LinearLayout-->
+<!--    android:id="@+id/bottombtn1"-->
+<!--    android:layout_width="0dp"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:orientation="vertical"-->
+<!--    android:layout_weight="1"-->
+<!--    android:clickable="true"-->
+<!--    android:focusable="true"-->
+<!--    >-->
+<!--    <ImageView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/home"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:contentDescription="Home"-->
+<!--        app:tint="@color/lightpurple"-->
+<!--        android:clickable="true"-->
+<!--        android:focusable="true"-->
+<!--        />-->
+<!--    <TextView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Home"-->
+<!--        android:gravity="center"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:textColor="@color/lightpurple"-->
+<!--        android:textSize="13dp"-->
+<!--        />-->
+<!--</LinearLayout>-->
+<!--<LinearLayout-->
+<!--    android:id="@+id/bottombtn2"-->
+<!--    android:layout_width="0dp"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:orientation="vertical"-->
+<!--    android:layout_weight="1"-->
+<!--    android:clickable="true"-->
+<!--    android:focusable="true"-->
+<!--    >-->
+<!--    <ImageView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/appointment"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:contentDescription="Search"-->
+<!--        app:tint="@color/lightpurple"-->
+<!--        />-->
+
+<!--    <TextView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Appointment"-->
+<!--        android:gravity="center"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:textColor="@color/lightpurple"-->
+<!--        android:textSize="13dp"/>-->
+<!--</LinearLayout>-->
+<!--<LinearLayout-->
+<!--    android:id="@+id/bottombtn3"-->
+<!--    android:layout_width="0dp"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:orientation="vertical"-->
+<!--    android:layout_weight="1"-->
+<!--    android:clickable="true"-->
+<!--    android:focusable="true"-->
+<!--    >-->
+<!--    <ImageView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/reviews"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:contentDescription="Add"-->
+<!--        app:tint="@color/lightpurple"/>-->
+<!--    <TextView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Reviews"-->
+<!--        android:gravity="center"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:contentDescription="Add"-->
+<!--        android:textColor="@color/lightpurple"-->
+<!--        android:textSize="13dp"/>-->
+<!--</LinearLayout>-->
+<!--<LinearLayout-->
+<!--    android:id="@+id/bottombtn4"-->
+<!--    android:layout_width="0dp"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:orientation="vertical"-->
+<!--    android:layout_weight="1"-->
+<!--    android:clickable="true"-->
+<!--    android:focusable="true"-->
+<!--    >-->
+<!--    <ImageView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/gall1"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:contentDescription="Reels"-->
+<!--        app:tint="@color/lightpurple"/>-->
+<!--    <TextView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Gallery"-->
+<!--        android:gravity="center"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:contentDescription="Reels"-->
+<!--        android:textColor="@color/lightpurple"-->
+<!--        android:textSize="13dp"-->
+<!--        />-->
+<!--</LinearLayout>-->
+<!--<LinearLayout-->
+<!--    android:id="@+id/bottombtn5"-->
+<!--    android:layout_width="0dp"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:orientation="vertical"-->
+<!--    android:layout_weight="1"-->
+<!--    android:clickable="true"-->
+<!--    android:focusable="true"-->
+<!--    >-->
+<!--    <ImageView-->
+<!--        android:id="@+id/bottombtn"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/contact"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:contentDescription="Profile"-->
+<!--        app:tint="@color/lightpurple"/>-->
+<!--    <TextView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Contact"-->
+<!--        android:gravity="center"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:contentDescription="Profile"-->
+<!--        android:textColor="@color/lightpurple"-->
+<!--        android:textSize="13dp"/>-->
+<!--</LinearLayout>-->
+<!--</LinearLayout>-->
